@@ -52,7 +52,7 @@ public class MainActivity extends AppCompatActivity {
 
             // Show total in Toast
             Toast.makeText(MainActivity.this, "You rolled a total of: " + total, Toast.LENGTH_SHORT).show();
-
+            //test
             // Restore button color after delay
             rollBtn.postDelayed(() ->
                     rollBtn.setBackgroundTintList(ContextCompat.getColorStateList(
