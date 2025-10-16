@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/newbackground"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <!-- Title Text -->
+    <TextView
+        android:id="@+id/app_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rehan's Dice Rolling Application"
+        android:textColor="@android:color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        android:gravity="center" />
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/image_dice_logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        app:srcCompat="@drawable/dicee_logo" />
+
+    <!-- Three Dice -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="40dp">
+
+        <ImageView
+            android:id="@+id/image_leftDice"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_weight="1"
+            app:srcCompat="@drawable/dice1"
+            android:contentDescription="@string/app_name" />
+
+        <ImageView
+            android:id="@+id/image_middleDice"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_weight="1"
+            app:srcCompat="@drawable/dice2"
+            android:contentDescription="@string/app_name" />
+
+        <ImageView
+            android:id="@+id/image_rightDice"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_weight="1"
+            app:srcCompat="@drawable/dice3"
+            android:contentDescription="@string/app_name" />
+    </LinearLayout>
+
+    <!-- Roll Button -->
+    <Button
+        android:id="@+id/Roll_btn"
+        android:layout_width="match_parent"
+        android:layout_height="73dp"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="@android:color/holo_purple"
+        android:text="ROLL DICE"
+        android:textColor="@android:color/white"
+        android:textSize="20sp" />
+</LinearLayout>
+
